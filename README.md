@@ -75,37 +75,39 @@
 
 ---------------------------------------
 
-34 Single-cell and spatial omics reveals region-specific plasticity and therapeutic vulnerabilities in metastatic high-risk neuroblastoma, **Science Advances**, 2026.07, [paper](https://doi.org/10.1126/sciadv.aec6749)
+35 Single-cell and spatial omics reveals region-specific plasticity and therapeutic vulnerabilities in metastatic high-risk neuroblastoma, **Science Advances**, 2026.07, [paper](https://doi.org/10.1126/sciadv.aec6749)
 
-33 Single-cell ATAC-seq analysis of human embryoid bodies reveals crucial transcription factor networks involved in early germ layer specification, **Cell & Bioscience**, 2026.03, [paper](https://doi.org/10.1186/s13578-026-01561-8), co-first & co-corresponding author
+34 Single-cell ATAC-seq analysis of human embryoid bodies reveals crucial transcription factor networks involved in early germ layer specification, **Cell & Bioscience**, 2026.03, [paper](https://doi.org/10.1186/s13578-026-01561-8), co-first & co-corresponding author
 
-32 Endogenous VEGF signaling acts as a guardian of human primed pluripotency, **Nature Communications**, 2026.03, [paper](https://doi.org/10.1038/s41467-026-70526-9)
+33 Endogenous VEGF signaling acts as a guardian of human primed pluripotency, **Nature Communications**, 2026.03, [paper](https://doi.org/10.1038/s41467-026-70526-9)
 
-31 YAP-TEAD regulates the super-enhancer network to control early surface ectoderm commitment, **Nucleic Acids Research**, 2026.01, [paper](https://doi.org/10.1093/nar/gkaf1285), co-corresponding author
+32 YAP-TEAD regulates the super-enhancer network to control early surface ectoderm commitment, **Nucleic Acids Research**, 2026.01, [paper](https://doi.org/10.1093/nar/gkaf1285), co-corresponding author
   
-30 Single-nucleus profiling of mouse inner ear aging uncovers cell type heterogeneity and hair cell subtype-specific age-related signatures, **Cell Reports**, 2025.06, [paper](https://doi.org/10.1016/j.celrep.2025.115781), co-first author
+31 Single-nucleus profiling of mouse inner ear aging uncovers cell type heterogeneity and hair cell subtype-specific age-related signatures, **Cell Reports**, 2025.06, [paper](https://doi.org/10.1016/j.celrep.2025.115781), co-first author
   
-29 Analysis of transcriptome and chromatin accessibility changes during the differentiation of human embryonic stem cells into neural progenitor cells, **Journal of Shanghai Jiao Tong University (Medical Science)**, 2025.04, [paper](https://xuebao.shsmu.edu.cn/CN/10.3969/j.issn.1674-8115.2025.04.001), co-corresponding author
+30 Analysis of transcriptome and chromatin accessibility changes during the differentiation of human embryonic stem cells into neural progenitor cells, **Journal of Shanghai Jiao Tong University (Medical Science)**, 2025.04, [paper](https://xuebao.shsmu.edu.cn/CN/10.3969/j.issn.1674-8115.2025.04.001), co-corresponding author
   
-28 A Novel Prognostic Signature of Mitophagy-Related E3 Ubiquitin Ligases in Breast Cancer, **International Journal of Molecular Sciences**, 2025.02, [paper](https://doi.org/10.3390/ijms26041551), co-corresponding author
+29 A Novel Prognostic Signature of Mitophagy-Related E3 Ubiquitin Ligases in Breast Cancer, **International Journal of Molecular Sciences**, 2025.02, [paper](https://doi.org/10.3390/ijms26041551), co-corresponding author
 
-27 Ultrasmall Cu2I2 nanoclusters trigger metabolic-epigenetic reprogramming and endogenous antioxidant systems for alleviating osteoarthritis, **Chemical Engineering Journal**, 2024.10, [paper](https://doi.org/10.1016/j.cej.2024.154568)
+28 Ultrasmall Cu2I2 nanoclusters trigger metabolic-epigenetic reprogramming and endogenous antioxidant systems for alleviating osteoarthritis, **Chemical Engineering Journal**, 2024.10, [paper](https://doi.org/10.1016/j.cej.2024.154568)
   
-26 ARID1A loss promotes RNA editing of CDK13 in an ADAR1-dependent manner, **BMC Biology**, 2024.06, [paper](https://doi.org/10.1186/s12915-024-01927-9)
+27 ARID1A loss promotes RNA editing of CDK13 in an ADAR1-dependent manner, **BMC Biology**, 2024.06, [paper](https://doi.org/10.1186/s12915-024-01927-9)
 
-25 Long-read sequencing reveals alternative splicing-driven, shared immunogenic neoepitopes regardless SF3B1 status in uveal melanoma, **Cancer Immunology Research**, 2023.12, [paper](https://doi.org/10.1158/2326-6066.cir-23-0083)
+26 Long-read sequencing reveals alternative splicing-driven, shared immunogenic neoepitopes regardless SF3B1 status in uveal melanoma, **Cancer Immunology Research**, 2023.12, [paper](https://doi.org/10.1158/2326-6066.cir-23-0083)
 
-24 Quantitative analysis of the developmental potential of cells and tissues based on evolutionary conservation of genes and regulatory regions, **Journal of Shanghai Jiao Tong University (Medical Science)**, 2023.11, [paper](https://xuebao.shsmu.edu.cn/CN/10.3969/j.issn.1674-8115.2023.11.006), co-corresponding author
+25 Quantitative analysis of the developmental potential of cells and tissues based on evolutionary conservation of genes and regulatory regions, **Journal of Shanghai Jiao Tong University (Medical Science)**, 2023.11, [paper](https://xuebao.shsmu.edu.cn/CN/10.3969/j.issn.1674-8115.2023.11.006), co-corresponding author
 
-23 Feature-weight based measurement of cancerous transcriptome using cohort-wide and sample-specific information, **Cellular Oncology**, 2023.10, {[code](https://github.com/jumphone/FWP), [paper](https://doi.org/10.1007/s13402-023-00879-6), [full-text](https://rdcu.be/dn9I1)}, corresponding author
+24 Feature-weight based measurement of cancerous transcriptome using cohort-wide and sample-specific information, **Cellular Oncology**, 2023.10, {[code](https://github.com/jumphone/FWP), [paper](https://doi.org/10.1007/s13402-023-00879-6), [full-text](https://rdcu.be/dn9I1)}, corresponding author
   
-22 Kinase-independent role of mTOR and on-/off-target effects of an mTOR kinase inhibitor, **Leukemia**, 2023.08, [paper](https://doi.org/10.1038/s41375-023-01987-w)
+23 Kinase-independent role of mTOR and on-/off-target effects of an mTOR kinase inhibitor, **Leukemia**, 2023.08, [paper](https://doi.org/10.1038/s41375-023-01987-w)
 
-21 InferLoop: leveraging single-cell chromatin accessibility for the signal of chromatin loop, **Briefings in Bioinformatics**, 2023.05, {[code](https://github.com/jumphone/InferLoop), [paper](https://doi.org/10.1093/bib/bbad166)}, first & co-corresponding author
+22 InferLoop: leveraging single-cell chromatin accessibility for the signal of chromatin loop, **Briefings in Bioinformatics**, 2023.05, {[code](https://github.com/jumphone/InferLoop), [paper](https://doi.org/10.1093/bib/bbad166)}, first & co-corresponding author
   
-20 Loss of phosphatase CTDNEP1 potentiates aggressive medulloblastoma by triggering MYC amplification and genomic instability, **Nature Communications**, 2023.02, [paper](https://doi.org/10.1038/s41467-023-36400-8)
+21 Loss of phosphatase CTDNEP1 potentiates aggressive medulloblastoma by triggering MYC amplification and genomic instability, **Nature Communications**, 2023.02, [paper](https://doi.org/10.1038/s41467-023-36400-8)
   
-19 Inducible lncRNA transgenic mice reveal continual role of HOTAIR in promoting breast cancer metastasis, **Elife**, 2022.12, [paper](https://doi.org/10.7554/elife.79126)
+20 Inducible lncRNA transgenic mice reveal continual role of HOTAIR in promoting breast cancer metastasis, **Elife**, 2022.12, [paper](https://doi.org/10.7554/elife.79126)
+
+19 (RETRACTED) Human fetal cerebellar cell atlas informs medulloblastoma origin and oncogenesis, **Nature**, 2022.11, [Retraction Note](https://www.nature.com/articles/s41586-025-09015-w), [Response](https://doi.org/10.1101/2025.06.01.657310)
   
 18 Single-cell multiomics identifies clinically relevant mesenchymal stem-like cells and key regulators for MPNST malignancy, **Science Advances**, 2022.11, [paper](https://doi.org/10.1126/sciadv.abo5442)
   
