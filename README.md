@@ -75,6 +75,8 @@
 
 ---------------------------------------
 
+36 InferC: Inferring Chromatin Architecture and Developmental Potential using Single-cell Chromatin Accessibility, **IEEE Transactions on Computational Biology and Bioinformatics**, 2026.12, accepted, in production, corresponding author
+
 35 Single-cell and spatial omics reveals region-specific plasticity and therapeutic vulnerabilities in metastatic high-risk neuroblastoma, **Science Advances**, 2026.07, [paper](https://doi.org/10.1126/sciadv.aec6749)
 
 34 Single-cell ATAC-seq analysis of human embryoid bodies reveals crucial transcription factor networks involved in early germ layer specification, **Cell & Bioscience**, 2026.03, [paper](https://doi.org/10.1186/s13578-026-01561-8), co-first & co-corresponding author
