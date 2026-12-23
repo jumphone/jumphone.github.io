@@ -75,7 +75,7 @@
 
 ---------------------------------------
 
-* InferC: Inferring Chromatin Architecture and Developmental Potential using Single-cell Chromatin Accessibility, **IEEE Transactions on Computational Biology and Bioinformatics (TCBB)**, 2026.12, accepted [in production], [code](https://github.com/jumphone/InferC), corresponding author
+* InferC: Inferring Chromatin Architecture and Developmental Potential using Single-cell Chromatin Accessibility, **IEEE Transactions on Computational Biology and Bioinformatics (TCBB)**, 2026.12, [early access](https://doi.org/10.1109/TCBBIO.2026.3766314), [code](https://github.com/jumphone/InferC), corresponding author
 
 * Single-cell and spatial omics reveals region-specific plasticity and therapeutic vulnerabilities in metastatic high-risk neuroblastoma, **Science Advances**, 2026.07, [paper](https://doi.org/10.1126/sciadv.aec6749)
 
