@@ -1,4 +1,4 @@
-<img width="468" height="20" alt="image" src="https://github.com/user-attachments/assets/c4a30237-7315-4b36-a03d-a101f214776e" /><p float="left">
+<p float="left">
 
 <img src="https://fzhang.bioinfo-lab.com/img/biuh_logo.jpg" height="60">
 
