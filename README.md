@@ -1,4 +1,4 @@
-<p float="left">
+<img width="468" height="20" alt="image" src="https://github.com/user-attachments/assets/c4a30237-7315-4b36-a03d-a101f214776e" /><p float="left">
 
 <img src="https://fzhang.bioinfo-lab.com/img/biuh_logo.jpg" height="60">
 
@@ -74,6 +74,8 @@
 ## ▸ Publication
 
 ---------------------------------------
+
+* CellChatESS: efficient signal streaming for CellChat inference, **Bioinformatics**, 2026.12, [paper](https://doi.org/10.1093/bioinformatics/btag965), co-corresponding author
 
 * InferC: Inferring Chromatin Architecture and Developmental Potential using Single-cell Chromatin Accessibility, **IEEE Transactions on Computational Biology and Bioinformatics (TCBB)**, 2026.12, [early access](https://doi.org/10.1109/TCBBIO.2026.3766314), [code](https://github.com/jumphone/InferC), corresponding author
 
